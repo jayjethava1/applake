@@ -8,6 +8,7 @@ import { ContactPage } from '../pages/ContactPage'
 import { PrivacyPage } from '../pages/PrivacyPage'
 import { TermsPage } from '../pages/TermsPage'
 import { AccountDeletionPage } from '../pages/AccountDeletionPage'
+import { ChildSafetyPage } from '../pages/ChildSafetyPage'
 
 export function AppRoutes() {
   return (
@@ -22,6 +23,7 @@ export function AppRoutes() {
           <Route path="/privacy-policy" element={<PrivacyPage />} />
           <Route path="/terms" element={<TermsPage />} />
           <Route path="/account-deletion" element={<AccountDeletionPage />} />
+          <Route path="/child-safety" element={<ChildSafetyPage />} />
         </Routes>
       </Layout>
     </HashRouter>
