@@ -111,7 +111,7 @@ export function HomePage() {
           <div className="grid gap-8 lg:grid-cols-[1fr_0.9fr] lg:items-center">
             <div>
               <p className="text-sm uppercase tracking-[0.3em] text-pink-300">Featured Product</p>
-              <h2 className="mt-3 text-3xl font-semibold text-white">SAATHI</h2>
+              <h2 className="mt-3 text-3xl font-semibold text-white">MATRIMONIC</h2>
               <p className="mt-4 text-zinc-300">Status: Active Development</p>
               <p className="mt-4 text-zinc-400">A modern matrimonial and relationship platform focused on profile authenticity, privacy, communication, and intelligent matchmaking.</p>
               <div className="mt-6 flex flex-wrap gap-2">
@@ -123,7 +123,7 @@ export function HomePage() {
             </div>
             <div className="rounded-[1.5rem] border border-white/10 bg-zinc-900/80 p-8">
               <div className="flex h-56 items-center justify-center rounded-[1.25rem] border border-dashed border-white/15 bg-gradient-to-br from-zinc-800 to-zinc-950">
-                <img src="/saathi-logo.svg" alt="SAATHI logo" className="h-28 w-auto" />
+                <img src="/saathi-logo.svg" alt="MATRIMONIC logo" className="h-28 w-auto" />
               </div>
             </div>
           </div>

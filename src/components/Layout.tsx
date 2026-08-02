@@ -121,6 +121,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               <li><Link to="/privacy-policy" className="hover:text-white">Privacy Policy</Link></li>
               <li><Link to="/terms" className="hover:text-white">Terms & Conditions</Link></li>
               <li><Link to="/account-deletion" className="hover:text-white">Account Deletion</Link></li>
+              <li><Link to="/child-safety" className="hover:text-white">Child Safety</Link></li>
             </ul>
           </div>
           <div>

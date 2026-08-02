@@ -5,16 +5,16 @@ export function TermsPage() {
   return (
     <div>
       <SEO
-        title="Terms & Conditions | SAATHI"
-        description="Terms and conditions for SAATHI by APPLAKE PRIVATE LIMITED covering eligibility, account use, content rules, safety, subscriptions, liability, and dispute resolution."
+        title="Terms & Conditions | MATRIMONIC"
+        description="Terms and conditions for MATRIMONIC by APPLAKE PRIVATE LIMITED covering eligibility, account use, content rules, safety, subscriptions, liability, and dispute resolution."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="max-w-3xl">
           <p className="text-sm uppercase tracking-[0.3em] text-pink-300">Terms & Conditions</p>
-          <h1 className="mt-4 text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">SAATHI Terms & Conditions</h1>
+          <h1 className="mt-4 text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">MATRIMONIC Terms & Conditions</h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-400">
-            These Terms govern your use of SAATHI, the matrimonial and relationship platform operated by APPLAKE PRIVATE LIMITED. If you do not agree with these Terms, do not use the service.
+            These Terms govern your use of MATRIMONIC, the matrimonial and relationship platform operated by APPLAKE PRIVATE LIMITED. If you do not agree with these Terms, do not use the service.
           </p>
         </div>
       </section>
@@ -67,14 +67,17 @@ export function TermsPage() {
             <section id="acceptance" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">1. Acceptance of Terms</h2>
               <p className="text-zinc-400 leading-8">
-                By accessing or using SAATHI, you agree to these Terms & Conditions and any updates we publish. If you do not agree with these Terms, you must stop using the service immediately.
+                By accessing or using MATRIMONIC, you agree to these Terms & Conditions and any updates we publish. If you do not agree with these Terms, you must stop using the service immediately.
               </p>
             </section>
 
             <section id="eligibility" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">2. Eligibility</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI is available only to individuals who are at least 18 years old and have legal capacity to enter into binding agreements. Users under 18 are strictly prohibited from using the platform.
+                MATRIMONIC is strictly for adults. By using this platform, you confirm that you are at least 21 years of age (for men) or 18 years of age (for women), which is the legal age for marriage in India. Users below these ages are strictly prohibited from using the platform.
+              </p>
+              <p className="text-zinc-400 leading-8">
+                By agreeing to these Terms, you represent and warrant that you meet the legal age requirement for marriage as per Indian law. We reserve the right to request age verification at any time and to terminate accounts that do not meet these requirements.
               </p>
               <p className="text-zinc-400 leading-8">
                 You must provide accurate and complete registration information and keep your account details current.</p>
@@ -98,7 +101,7 @@ export function TermsPage() {
             <section id="profiles" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">4. User Profiles</h2>
               <p className="text-zinc-400 leading-8">
-                You are responsible for the accuracy of the information you publish on your profile. SAATHI is designed for authentic connections, and misleading or false profiles undermine community trust.
+                You are responsible for the accuracy of the information you publish on your profile. MATRIMONIC is designed for authentic connections, and misleading or false profiles undermine community trust.
               </p>
               <ul className="mt-4 space-y-2 text-zinc-400">
                 <li>Do not create fake profiles.</li>
@@ -114,14 +117,14 @@ export function TermsPage() {
             <section id="conduct" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">5. User Conduct</h2>
               <p className="text-zinc-400 leading-8">
-                Users must engage respectfully and avoid conduct that harms others or disrupts SAATHI’s operations.</p>
+                Users must engage respectfully and avoid conduct that harms others or disrupts MATRIMONIC’s operations.</p>
               <ul className="mt-4 space-y-2 text-zinc-400">
                 <li>Do not harass, threaten, stalk, or abuse other users.</li>
                 <li>Do not share hateful, abusive, or unlawful content.</li>
                 <li>Do not create fake profiles, impersonate others, or misrepresent your identity.</li>
                 <li>Do not promote matrimonial fraud, romance scams, financial scams, or any deceptive schemes.</li>
                 <li>Do not send spam, bulk unsolicited messages, unauthorized advertising, or commercial solicitations.</li>
-                <li>Do not use automated bots, scripts, data scraping, or reverse engineering to access or interact with SAATHI.</li>
+                <li>Do not use automated bots, scripts, data scraping, or reverse engineering to access or interact with MATRIMONIC.</li>
                 <li>Do not operate multiple fake accounts or attempt to evade account restrictions.</li>
                 <li>Do not upload illegal, unauthorized, or misleading photos or content.</li>
                 <li>Do not attempt to bypass platform filters, restrictions, or security measures.</li>
@@ -133,7 +136,7 @@ export function TermsPage() {
             <section id="reporting" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">6. Reporting and Blocking</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI provides reporting and blocking tools so users can flag inappropriate behavior and protect themselves.</p>
+                MATRIMONIC provides reporting and blocking tools so users can flag inappropriate behavior and protect themselves.</p>
               <ul className="mt-4 space-y-2 text-zinc-400">
                 <li>Report inappropriate users or profiles.</li>
                 <li>Report fake accounts, impersonation, harassment, and abuse.</li>
@@ -150,13 +153,13 @@ export function TermsPage() {
               <p className="text-zinc-400 leading-8">
                 APPLAKE PRIVATE LIMITED does not conduct background checks unless explicitly stated in the service. Verification features are only supplemental and do not guarantee identity, intentions, or conduct.</p>
               <p className="text-zinc-400 leading-8">
-                Users should exercise caution when sharing personal information, communicating with others, or meeting in person. SAATHI cannot guarantee the actions or intentions of other users.</p>
+                Users should exercise caution when sharing personal information, communicating with others, or meeting in person. MATRIMONIC cannot guarantee the actions or intentions of other users.</p>
             </section>
 
             <section id="offline-meetings" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">7.1 Offline Meetings and User Interactions</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI is an online platform designed to facilitate introductions, communication, and connections between users. Any interaction, relationship, meeting, travel arrangement, financial transaction, gift exchange, or other activity that occurs outside the platform is solely between the involved users.
+                MATRIMONIC is an online platform designed to facilitate introductions, communication, and connections between users. Any interaction, relationship, meeting, travel arrangement, financial transaction, gift exchange, or other activity that occurs outside the platform is solely between the involved users.
               </p>
               <p className="text-zinc-400 leading-8">
                 APPLAKE PRIVATE LIMITED is not a party to any relationship, agreement, engagement, marriage, or arrangement between users and does not guarantee identity, intentions, character, conduct, compatibility, marital status, financial status, employment, education, family background, or the accuracy of any information provided by any user.
@@ -199,7 +202,7 @@ export function TermsPage() {
             <section id="messaging" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">9. Messaging and Communications</h2>
               <p className="text-zinc-400 leading-8">
-                You are responsible for the messages you send through SAATHI. Respectful communication is required at all times.</p>
+                You are responsible for the messages you send through MATRIMONIC. Respectful communication is required at all times.</p>
               <ul className="mt-4 space-y-2 text-zinc-400">
                 <li>Do not harass other users through messages.</li>
                 <li>Do not send offensive, unlawful, or abusive content.</li>
@@ -214,7 +217,7 @@ export function TermsPage() {
               <p className="text-zinc-400 leading-8">
                 Users retain ownership of the content they upload, including profile details, photos, and messages.</p>
               <p className="text-zinc-400 leading-8">
-                By uploading content, you grant SAATHI a limited license to display, store, and process that content to provide platform functionality.</p>
+                By uploading content, you grant MATRIMONIC a limited license to display, store, and process that content to provide platform functionality.</p>
               <p className="text-zinc-400 leading-8">
                 APPLAKE PRIVATE LIMITED does not claim ownership of user-generated content.</p>
             </section>
@@ -230,7 +233,7 @@ export function TermsPage() {
             <section id="subscriptions" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">12. Subscription and Paid Features</h2>
               <p className="text-zinc-400 leading-8">
-                Some SAATHI features may require payment or a subscription. Subscription terms, pricing, and billing details will be displayed before purchase.</p>
+                Some MATRIMONIC features may require payment or a subscription. Subscription terms, pricing, and billing details will be displayed before purchase.</p>
               <p className="text-zinc-400 leading-8">
                 Pricing may change, and refunds are governed by applicable laws and the payment policies of the platform used to complete the purchase.</p>
             </section>
@@ -289,7 +292,7 @@ export function TermsPage() {
             <section id="availability" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">20. Platform Availability</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI is provided on an "as available" basis. We do not guarantee uninterrupted service, error-free operation, or continuous availability.</p>
+                MATRIMONIC is provided on an "as available" basis. We do not guarantee uninterrupted service, error-free operation, or continuous availability.</p>
               <p className="text-zinc-400 leading-8">
                 Maintenance, updates, or technical interruptions may occur from time to time.</p>
             </section>
@@ -297,7 +300,7 @@ export function TermsPage() {
             <section id="third-party" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">21. Third-Party Services</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI may rely on third-party cloud hosting, analytics services, communication providers, and infrastructure vendors.</p>
+                MATRIMONIC may rely on third-party cloud hosting, analytics services, communication providers, and infrastructure vendors.</p>
               <p className="text-zinc-400 leading-8">
                 APPLAKE PRIVATE LIMITED is not responsible for the availability, policies, or practices of third-party service providers.</p>
             </section>
@@ -319,13 +322,13 @@ export function TermsPage() {
             <section id="privacy" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">24. Privacy Policy</h2>
               <p className="text-zinc-400 leading-8">
-                Your use of SAATHI is also governed by our Privacy Policy. Please review the Privacy Policy for details on how we collect, use, and protect personal information.</p>
+                Your use of MATRIMONIC is also governed by our Privacy Policy. Please review the Privacy Policy for details on how we collect, use, and protect personal information.</p>
             </section>
 
             <section id="changes" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">25. Changes to Terms</h2>
               <p className="text-zinc-400 leading-8">
-                We may update these Terms periodically. Continued use of SAATHI after changes indicates acceptance of the revised Terms.</p>
+                We may update these Terms periodically. Continued use of MATRIMONIC after changes indicates acceptance of the revised Terms.</p>
             </section>
 
             <section id="law" className="space-y-4">

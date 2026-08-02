@@ -14,8 +14,8 @@ export function ChildSafetyPage() {
   return (
     <div>
       <SEO
-        title="Child Safety Standards | SAATHI"
-        description="SAATHI Child Safety Standards — our commitment to preventing child sexual abuse and exploitation (CSAE), reporting mechanisms, CSAM policy, and child safety point of contact."
+        title="Child Safety Standards | MATRIMONIC"
+        description="MATRIMONIC Child Safety Standards — our commitment to preventing child sexual abuse and exploitation (CSAE), reporting mechanisms, CSAM policy, and child safety point of contact."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
@@ -23,7 +23,7 @@ export function ChildSafetyPage() {
           <p className="text-sm uppercase tracking-[0.3em] text-pink-300">Child Safety</p>
           <h1 className="mt-4 text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">Child Safety Standards</h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-400">
-            At SAATHI, we are committed to maintaining a safe platform free from child sexual abuse and exploitation. This page outlines our standards, reporting mechanisms, and compliance with child safety regulations.
+            At MATRIMONIC, we are committed to maintaining a safe platform free from child sexual abuse and exploitation. This page outlines our standards, reporting mechanisms, and compliance with child safety regulations.
           </p>
         </div>
       </section>
@@ -58,7 +58,7 @@ export function ChildSafetyPage() {
             <section id="commitment" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">1. Our Commitment</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI, operated by APPLAKE PRIVATE LIMITED, is committed to protecting children from sexual abuse and exploitation. We maintain a zero-tolerance approach toward any form of Child Sexual Abuse and Exploitation (CSAE) and Child Sexual Abuse Material (CSAM) on our platform.
+                MATRIMONIC, operated by APPLAKE PRIVATE LIMITED, is committed to protecting children from sexual abuse and exploitation. We maintain a zero-tolerance approach toward any form of Child Sexual Abuse and Exploitation (CSAE) and Child Sexual Abuse Material (CSAM) on our platform.
               </p>
               <p className="text-zinc-400 leading-8">
                 These Child Safety Standards are published in accordance with Google Play's Child Safety Standards Policy and reflect our dedication to maintaining a safe environment for all users. We continuously review and strengthen our policies, detection mechanisms, and response procedures.
@@ -68,7 +68,7 @@ export function ChildSafetyPage() {
             <section id="zero-tolerance" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">2. Zero Tolerance Policy</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI has a zero-tolerance policy toward:
+                MATRIMONIC has a zero-tolerance policy toward:
               </p>
               <ul className="mt-4 space-y-2 text-zinc-400 list-disc pl-6">
                 <li>Any content depicting, promoting, or facilitating child sexual abuse or exploitation.</li>
@@ -84,7 +84,7 @@ export function ChildSafetyPage() {
             <section id="age-restriction" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">3. Age Restriction</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI is strictly intended for adults aged 18 years and older. Individuals under the age of 18 are prohibited from creating accounts or using our platform.
+                MATRIMONIC is strictly intended for adults aged 18 years and older. Individuals under the age of 18 are prohibited from creating accounts or using our platform.
               </p>
               <p className="text-zinc-400 leading-8">
                 We require users to confirm their age during registration. Any account found to belong to a minor or created on behalf of a minor is immediately terminated. We do not knowingly collect, store, or process personal information from individuals under 18 years of age.
@@ -94,7 +94,7 @@ export function ChildSafetyPage() {
             <section id="csam-policy" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">4. Child Sexual Abuse Material (CSAM) Policy</h2>
               <p className="text-zinc-400 leading-8">
-                CSAM is strictly prohibited on SAATHI. CSAM includes any visual depiction — including photos, videos, and computer-generated imagery — involving a minor engaged in sexually explicit conduct.
+                CSAM is strictly prohibited on MATRIMONIC. CSAM includes any visual depiction — including photos, videos, and computer-generated imagery — involving a minor engaged in sexually explicit conduct.
               </p>
               <p className="text-zinc-400 leading-8">
                 We take the following measures against CSAM:
@@ -127,7 +127,7 @@ export function ChildSafetyPage() {
             <section id="reporting" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">6. In-App Reporting Mechanism</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI provides an in-app mechanism for users to report concerns, including suspected CSAE or CSAM. Users can report other users, specific content, or conversations directly within the app without needing to leave the platform.
+                MATRIMONIC provides an in-app mechanism for users to report concerns, including suspected CSAE or CSAM. Users can report other users, specific content, or conversations directly within the app without needing to leave the platform.
               </p>
               <p className="text-zinc-400 leading-8">
                 To report a concern:
@@ -160,7 +160,7 @@ export function ChildSafetyPage() {
             <section id="legal-compliance" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">8. Legal Compliance</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI complies with all applicable child safety laws, including:
+                MATRIMONIC complies with all applicable child safety laws, including:
               </p>
               <ul className="mt-4 space-y-2 text-zinc-400 list-disc pl-6">
                 <li>The Protection of Children from Sexual Offences (POCSO) Act, 2012 (India).</li>
@@ -176,7 +176,7 @@ export function ChildSafetyPage() {
             <section id="prevention" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">9. Prevention Measures</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI employs multiple layers of prevention to protect children:
+                MATRIMONIC employs multiple layers of prevention to protect children:
               </p>
               <ul className="mt-4 space-y-2 text-zinc-400 list-disc pl-6">
                 <li>Age verification during account registration with minimum age requirement of 18 years.</li>

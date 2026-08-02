@@ -26,16 +26,16 @@ export function AccountDeletionPage() {
   return (
     <div>
       <SEO
-        title="Delete Your Account | SAATHI"
-        description="You have full control over your personal information. Learn how to delete your SAATHI account, what data is removed, and what may be retained under applicable Indian law."
+        title="Delete Your Account | MATRIMONIC"
+        description="You have full control over your personal information. Learn how to delete your MATRIMONIC account, what data is removed, and what may be retained under applicable Indian law."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="max-w-3xl">
           <p className="text-sm uppercase tracking-[0.3em] text-pink-300">Account Management</p>
-          <h1 className="mt-4 text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">Delete Your Saathi Account</h1>
+          <h1 className="mt-4 text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">Delete Your Matrimonic Account</h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-400">
-            You have full control over your personal information. You can request deletion of your Saathi account at any time.
+            You have full control over your personal information. You can request deletion of your Matrimonic account at any time.
           </p>
         </div>
       </section>
@@ -51,11 +51,11 @@ export function AccountDeletionPage() {
               <h2 className="text-2xl font-semibold text-white">How to Delete Your Account</h2>
             </div>
             <p className="mb-8 leading-7 text-zinc-400">
-              You can delete your account directly from the Saathi mobile application. Follow the steps below:
+              You can delete your account directly from the Matrimonic mobile application. Follow the steps below:
             </p>
             <div className="space-y-4">
               {[
-                'Open the Saathi app.',
+                'Open the Matrimonic app.',
                 'Go to Profile.',
                 'Open Settings.',
                 'Tap Delete Account.',
@@ -164,7 +164,7 @@ export function AccountDeletionPage() {
 
           <div className="rounded-2xl border border-white/5 bg-zinc-950/70 p-6 text-center">
             <p className="text-sm leading-6 text-zinc-400">
-              Saathi respects your privacy and is committed to protecting your personal information in accordance
+              Matrimonic respects your privacy and is committed to protecting your personal information in accordance
               with applicable Indian laws and our Privacy Policy.
             </p>
           </div>

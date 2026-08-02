@@ -14,16 +14,16 @@ export function PrivacyPage() {
   return (
     <div>
       <SEO
-        title="Privacy Policy | SAATHI"
-        description="Privacy policy for APPLAKE PRIVATE LIMITED SAATHI platform covering data collection, user controls, safety tools, account deletion, and security."
+        title="Privacy Policy | MATRIMONIC"
+        description="Privacy policy for APPLAKE PRIVATE LIMITED MATRIMONIC platform covering data collection, user controls, safety tools, account deletion, and security."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="max-w-3xl">
           <p className="text-sm uppercase tracking-[0.3em] text-pink-300">Privacy Policy</p>
-          <h1 className="mt-4 text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">SAATHI Privacy Policy</h1>
+          <h1 className="mt-4 text-4xl font-semibold text-white sm:text-5xl lg:text-6xl">MATRIMONIC Privacy Policy</h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-400">
-            APPLAKE PRIVATE LIMITED operates the SAATHI matrimonial and relationship platform with a focus on trust, safety, and transparent handling of personal information.
+            APPLAKE PRIVATE LIMITED operates the MATRIMONIC matrimonial and relationship platform with a focus on trust, safety, and transparent handling of personal information.
           </p>
         </div>
       </section>
@@ -63,7 +63,7 @@ export function PrivacyPage() {
             <section id="introduction" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">Introduction</h2>
               <p className="text-zinc-400 leading-8">
-                APPLAKE PRIVATE LIMITED operates SAATHI, a matrimonial and relationship platform designed for adults seeking meaningful connections. This Privacy Policy explains how we collect, use, disclose, and protect personal information when people use the SAATHI website and mobile application.
+                APPLAKE PRIVATE LIMITED operates MATRIMONIC, a matrimonial and relationship platform designed for adults seeking meaningful connections. This Privacy Policy explains how we collect, use, disclose, and protect personal information when people use the MATRIMONIC website and mobile application.
               </p>
               <p className="text-zinc-400 leading-8">
                 We are committed to giving users clear control over their data, maintaining secure platform operations, and supporting safe interactions across profile discovery, matchmaking, and communication tools.
@@ -73,7 +73,7 @@ export function PrivacyPage() {
             <section id="information" className="space-y-6">
               <h2 className="text-2xl font-semibold text-white">Information We Collect</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI collects information needed to create profiles, deliver matchmaking services, operate features, and keep the platform secure.
+                MATRIMONIC collects information needed to create profiles, deliver matchmaking services, operate features, and keep the platform secure.
               </p>
 
               <div className="space-y-5 rounded-3xl bg-zinc-950/80 p-6">
@@ -115,7 +115,7 @@ export function PrivacyPage() {
             <section id="how-we-use" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">How We Use Information</h2>
               <p className="text-zinc-400 leading-8">
-                We use information to operate SAATHI, improve the experience, protect the community, and communicate updates.
+                We use information to operate MATRIMONIC, improve the experience, protect the community, and communicate updates.
               </p>
               <ul className="mt-4 space-y-3 text-zinc-400">
                 <li>Create and manage user accounts.</li>
@@ -131,7 +131,7 @@ export function PrivacyPage() {
             <section id="profile-visibility" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">Profile Visibility</h2>
               <p className="text-zinc-400 leading-8">
-                Certain profile information may be visible to other users in SAATHI’s discovery and matchmaking views. Users control most profile fields and may choose which details to share publicly.
+                Certain profile information may be visible to other users in MATRIMONIC’s discovery and matchmaking views. Users control most profile fields and may choose which details to share publicly.
               </p>
               <p className="text-zinc-400 leading-8">
                 Avoid sharing sensitive personal information in profile fields or public profile content. Information visible to other members should be limited to what is necessary for authentic and respectful connection building.
@@ -153,7 +153,7 @@ export function PrivacyPage() {
                 APPLAKE PRIVATE LIMITED does not sell personal information.
               </p>
               <p className="text-zinc-400 leading-8">
-                We may share information only when necessary to operate SAATHI, to comply with legal obligations, or to protect safety and security.
+                We may share information only when necessary to operate MATRIMONIC, to comply with legal obligations, or to protect safety and security.
               </p>
               <ul className="mt-4 space-y-3 text-zinc-400">
                 <li>With service providers necessary to operate the platform.</li>
@@ -165,7 +165,7 @@ export function PrivacyPage() {
             <section id="data-retention" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">Data Retention</h2>
               <p className="text-zinc-400 leading-8">
-                We retain personal data for as long as necessary to provide the SAATHI services, maintain account security, protect the community, and comply with applicable legal and operational requirements.
+                We retain personal data for as long as necessary to provide the MATRIMONIC services, maintain account security, protect the community, and comply with applicable legal and operational requirements.
               </p>
               <p className="text-zinc-400 leading-8">
                 If an account becomes inactive, we may notify the user and, after a reasonable period of inactivity, deactivate the account. If the account is not reactivated within the stated period, we may delete or anonymize the account data, unless we are required to keep certain records for legal, fraud-prevention, dispute-resolution, or security purposes.
@@ -195,16 +195,16 @@ export function PrivacyPage() {
             <section id="children" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">Children's Privacy</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI is intended only for adults and is not directed to children under 18 years of age.
+                MATRIMONIC is strictly intended for adults of legal marriageable age — minimum 21 years for men and 18 years for women as per Indian law. This platform is not directed to children or individuals below the legal marriage age.
               </p>
               <p className="text-zinc-400 leading-8">
-                We do not knowingly collect personal information from children under 18. If we learn that a child has provided information without parental consent, we will take steps to delete that information promptly.</p>
+                We do not knowingly collect personal information from individuals below the legal marriage age. If we learn that an underage individual has provided information, we will take steps to delete that information promptly and terminate the associated account.</p>
             </section>
 
             <section id="third-party" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">Third-Party Services</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI may use third-party services such as hosting providers, analytics providers, and cloud infrastructure providers.
+                MATRIMONIC may use third-party services such as hosting providers, analytics providers, and cloud infrastructure providers.
               </p>
               <p className="text-zinc-400 leading-8">
                 These service providers process data only as needed to support the platform and operate under their own privacy practices.
@@ -256,7 +256,7 @@ export function PrivacyPage() {
             <section id="safety" className="space-y-6">
               <h2 className="text-2xl font-semibold text-white">Safety, Reporting, and Platform Conduct</h2>
               <p className="text-zinc-400 leading-8">
-                SAATHI provides tools to help users report inappropriate content, harassment, fake accounts, fraud, or suspicious behavior. Reports may be reviewed by authorized administrators or moderators to maintain platform safety.</p>
+                MATRIMONIC provides tools to help users report inappropriate content, harassment, fake accounts, fraud, or suspicious behavior. Reports may be reviewed by authorized administrators or moderators to maintain platform safety.</p>
 
               <div className="space-y-5 rounded-3xl bg-zinc-950/80 p-6">
                 <div>
@@ -296,7 +296,7 @@ export function PrivacyPage() {
                 <div>
                   <h3 className="text-xl font-semibold text-white">Moderation</h3>
                   <p className="mt-4 text-zinc-400 leading-7">
-                    SAATHI may review, restrict, remove, or take action against content or accounts that violate platform rules, involve harassment, promote illegal activity, mislead others, or threaten platform safety.</p>
+                    MATRIMONIC may review, restrict, remove, or take action against content or accounts that violate platform rules, involve harassment, promote illegal activity, mislead others, or threaten platform safety.</p>
                 </div>
 
                 <div>
@@ -323,7 +323,7 @@ export function PrivacyPage() {
                 <div>
                   <h3 className="text-xl font-semibold text-white">Safety Disclaimer</h3>
                   <p className="mt-4 text-zinc-400 leading-7">
-                    While SAATHI provides reporting, blocking, moderation, and account controls, no online platform can guarantee the conduct or intentions of users. Exercise caution when sharing personal information or meeting people in person.</p>
+                    While MATRIMONIC provides reporting, blocking, moderation, and account controls, no online platform can guarantee the conduct or intentions of users. Exercise caution when sharing personal information or meeting people in person.</p>
                 </div>
 
                 <div>
@@ -343,7 +343,7 @@ export function PrivacyPage() {
             <section id="changes" className="space-y-4">
               <h2 className="text-2xl font-semibold text-white">Changes To This Policy</h2>
               <p className="text-zinc-400 leading-8">
-                We may update this policy from time to time. The latest version will always be available at https://applake.in and within the SAATHI application.
+                We may update this policy from time to time. The latest version will always be available at https://applake.in and within the MATRIMONIC application.
               </p>
               <p className="text-zinc-400 leading-8">
                 When changes are material, we will notify users through the app or by email when practicable.
